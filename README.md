@@ -1,5 +1,6 @@
 # TensorflowLiteCplusplus
- TensorflowLiteCplusplus Linux_x64
+
+TensorflowLiteCplusplus Linux_x64
  
 bazel build -c opt //tensorflow/lite:libtensorflowlite.so
 
